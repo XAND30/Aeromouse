@@ -5,7 +5,6 @@ import pyautogui
 import numpy as np
 import math
 import time
-import webbrowser
 
 # Configuraçoes de Estado e Variaveis Globais
 pressionar_cliq = False
@@ -154,7 +153,6 @@ while cap.isOpened():
     
     # Aguarda pela tecla 'q' para fechar o programa
     if cv2.waitKey(1) & 0xFF == ord('q'):
-        webbrowser.open_new("https://youtu.be/N1GmQdWzSRU")
         break
 
 # Libera a camera e fecha todas as janelas do OpenCV ao sair
