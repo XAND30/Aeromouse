@@ -48,7 +48,6 @@ python Cursor.py
 ```text
 AeroMouse/
 ├── Cursor.py              # Script principal de captura, detecção e controle do mouse
-├── hand_landmarker.task   # Modelo de detecção de landmarks da mão (MediaPipe Tasks)
 └── README.md              # Documentação do projeto
 ```
 
